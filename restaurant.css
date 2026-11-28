@@ -19,7 +19,7 @@ body {
   color: var(--r-texte);
   background: var(--r-creme);
   line-height: 1.6;
-  padding-bottom: 74px; /* place pour le bouton fixe */
+  padding-bottom: 90px; /* place pour le bouton fixe */
 }
 .container { width: min(1120px, 92%); margin-inline: auto; }
 img { max-width: 100%; }
