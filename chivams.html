@@ -20,7 +20,7 @@
       content="https://vitrine-express-seven.vercel.app/photos/chivams-accueil.webp"
     />
     <link rel="stylesheet" href="/fonts.css" />
-    <link rel="stylesheet" href="/chivams.css" />
+    <link rel="stylesheet" href="/chivams.css?v=20261201-3" />
   </head>
   <body>
     <div class="demo-banner">MAQUETTE D'EXEMPLE — CONTENUS À PERSONNALISER</div>
@@ -58,44 +58,122 @@
     <main>
       <!-- 1. ACCUEIL -->
       <section id="accueil" class="hero">
-        <img
-          src="/photos/chivams-accueil.webp"
-          alt="Illustration des services CHIVAM'S : transfert, impression, photos, études et téléphonie"
-          width="1200"
-          height="800"
-          fetchpriority="high"
-        />
-        <div class="hero-veil"></div>
-        <div class="container hero-content">
-          <p class="eyebrow eyebrow-light">CENTRE MULTI-SERVICES · ABIDJAN</p>
-          <h1>
-            CHIVAM'S
-            <span>MULTI-SERVICES</span>
-          </h1>
-          <p class="hero-tagline">
-            Transfert d'argent, impressions, photos d'identité, Campus France,
-            cours de renforcement, téléphonie — et une sélection Balea, au même endroit.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#services">Découvrir les services</a>
-            <a
-              class="btn btn-outline-light"
-              href="https://wa.me/2250709082532?text=Bonjour%20CHIVAM%27S%20MULTI-SERVICES%2C%20je%20souhaite%20des%20informations."
-              target="_blank"
-              rel="noopener"
-            >
+        <div class="container hero-layout">
+          <div class="hero-content">
+            <p class="eyebrow eyebrow-light">CENTRE MULTI-SERVICES</p>
+            <p class="hero-location">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.7 8.7 0 0 1-3.8-.9L3 21l2-4.8a8.4 8.4 0 1 1 16-4.7Z" />
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
               </svg>
-              Contactez-nous sur WhatsApp
-            </a>
+              <span>Koumassi · Abidjan</span>
+            </p>
+            <h1>
+              CHIVAM'S
+              <span>MULTI-SERVICES</span>
+            </h1>
+            <p class="hero-tagline">
+              Transfert d'argent, impressions, photos d'identité, Campus France,
+              cours de renforcement, téléphonie — et une sélection Balea, au même endroit.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#services">Découvrir les services</a>
+              <a
+                class="btn btn-outline-light"
+                href="https://wa.me/2250709082532?text=Bonjour%20CHIVAM%27S%20MULTI-SERVICES%2C%20je%20souhaite%20des%20informations."
+                target="_blank"
+                rel="noopener"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.7 8.7 0 0 1-3.8-.9L3 21l2-4.8a8.4 8.4 0 1 1 16-4.7Z" />
+                </svg>
+                Contactez-nous sur WhatsApp
+              </a>
+            </div>
+            <ul class="hero-stats">
+              <li><strong>6</strong><span>services</span></li>
+              <li><strong>6j/7</strong><span>ouvert</span></li>
+              <li><strong>Koumassi</strong><span>à votre écoute</span></li>
+            </ul>
+            <p class="hero-note">Maquette offerte — horaires et tarifs à confirmer.</p>
           </div>
-          <ul class="hero-stats">
-            <li><strong>6</strong><span>services</span></li>
-            <li><strong>6j/7</strong><span>ouvert</span></li>
-            <li><strong>Koumassi</strong><span>à votre écoute</span></li>
-          </ul>
-          <p class="hero-note">Maquette offerte — horaires et tarifs à confirmer.</p>
+
+          <div class="hero-panel" aria-hidden="true">
+            <div class="hero-panel-top">
+              <span class="hero-panel-logo">C</span>
+              <span class="hero-panel-brand">
+                <strong>CHIVAM'S</strong>
+                <small>MULTI-SERVICES</small>
+              </span>
+              <span class="hero-panel-count">6 services</span>
+            </div>
+            <ul class="hero-panel-grid">
+              <li>
+                <span class="hero-panel-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <path d="M4 7h12" />
+                    <path d="m13 4 3 3-3 3" />
+                    <path d="M20 17H8" />
+                    <path d="m11 14-3 3 3 3" />
+                  </svg>
+                </span>
+                <span class="hero-panel-label">Transfert</span>
+              </li>
+              <li>
+                <span class="hero-panel-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <path d="M6 9V3h12v6" />
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                    <rect x="6" y="14" width="12" height="7" rx="1" />
+                  </svg>
+                </span>
+                <span class="hero-panel-label">Impression</span>
+              </li>
+              <li>
+                <span class="hero-panel-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z" />
+                    <circle cx="12" cy="13" r="3.5" />
+                  </svg>
+                </span>
+                <span class="hero-panel-label">Photos</span>
+              </li>
+              <li>
+                <span class="hero-panel-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
+                  </svg>
+                </span>
+                <span class="hero-panel-label">Campus France</span>
+              </li>
+              <li>
+                <span class="hero-panel-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H11v17H5.5A2.5 2.5 0 0 0 3 22V5.5Z" />
+                    <path d="M21 5.5A2.5 2.5 0 0 0 18.5 3H13v17h5.5A2.5 2.5 0 0 1 21 22V5.5Z" />
+                  </svg>
+                </span>
+                <span class="hero-panel-label">Cours 6e–Term.</span>
+              </li>
+              <li>
+                <span class="hero-panel-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                    <path d="M10 5h4M11 18h2" />
+                  </svg>
+                </span>
+                <span class="hero-panel-label">Téléphonie</span>
+              </li>
+            </ul>
+            <p class="hero-panel-address">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Koumassi · près de la pharmacie Iroko</span>
+            </p>
+          </div>
         </div>
       </section>
 
@@ -506,16 +584,74 @@
       <section id="boutique" class="section">
         <div class="container split">
           <div class="split-media">
-            <img
-              src="/photos/chivams-centre.webp"
-              alt="Illustration d'un centre multi-services avec ordinateur, imprimante et téléphone"
-              width="1200"
-              height="800"
-              loading="lazy"
-            />
-            <span class="media-badge">
-              <span aria-hidden="true">📍</span> Koumassi
-            </span>
+            <div class="centre-panel">
+              <div class="centre-head">
+                <span class="centre-logo" aria-hidden="true">C</span>
+                <span class="centre-brand">
+                  <strong>CHIVAM'S</strong>
+                  <small>MULTI-SERVICES</small>
+                </span>
+                <span class="centre-status">6j/7</span>
+              </div>
+              <div class="centre-cards">
+                <div class="centre-card">
+                  <span class="centre-card-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                      <rect x="2" y="3" width="20" height="14" rx="2" />
+                      <path d="M8 21h8M12 17v4" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Documents & impressions</strong>
+                    <span>Impression, scan, photocopie</span>
+                  </div>
+                </div>
+                <div class="centre-card">
+                  <span class="centre-card-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                      <rect x="2" y="6" width="20" height="12" rx="2" />
+                      <circle cx="12" cy="12" r="2.5" />
+                      <path d="M6 12h.01M18 12h.01" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Transfert d'argent</strong>
+                    <span>Wave · Orange Money</span>
+                  </div>
+                </div>
+                <div class="centre-card">
+                  <span class="centre-card-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                      <path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H11v17H5.5A2.5 2.5 0 0 0 3 22V5.5Z" />
+                      <path d="M21 5.5A2.5 2.5 0 0 0 18.5 3H13v17h5.5A2.5 2.5 0 0 1 21 22V5.5Z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Études & cours</strong>
+                    <span>Campus France · 6e à Terminale</span>
+                  </div>
+                </div>
+                <div class="centre-card">
+                  <span class="centre-card-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                      <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                      <path d="M10 5h4M11 18h2" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Téléphonie & photos</strong>
+                    <span>Vente, réparation, photos d'identité</span>
+                  </div>
+                </div>
+              </div>
+              <p class="centre-address">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Koumassi, Abidjan — près de la pharmacie Iroko</span>
+              </p>
+            </div>
           </div>
           <div class="split-body">
             <p class="eyebrow">UN SERVICE DE PROXIMITÉ</p>
