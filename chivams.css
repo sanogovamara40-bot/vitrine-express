@@ -1,0 +1,484 @@
+/* Maquette CHIVAM'S MULTI-SERVICES — bleu profond, or et crème */
+:root {
+  --c-navy: #0c2742;
+  --c-navy-2: #143d66;
+  --c-teal: #0f8f8b;
+  --c-gold: #f2b51d;
+  --c-gold-dark: #d99a05;
+  --c-cream: #f7f4ee;
+  --c-white: #ffffff;
+  --c-ink: #182230;
+  --c-muted: #667085;
+  --c-line: #e2e7ee;
+  --c-wa: #1fa855;
+  --c-wa-dark: #178a45;
+  --radius: 20px;
+  --shadow: 0 18px 50px rgba(12, 39, 66, 0.08);
+}
+
+* { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: hidden; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Karla, sans-serif;
+  color: var(--c-ink);
+  background: var(--c-cream);
+  line-height: 1.6;
+  padding-bottom: 92px;
+  overflow-wrap: break-word;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--c-gold); outline-offset: 3px; }
+[id] { scroll-margin-top: 86px; }
+.container { width: min(1140px, 92%); margin-inline: auto; }
+
+.demo-banner {
+  background: var(--c-navy);
+  color: #fff;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  padding: 8px 10px;
+}
+
+/* En-tête */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(247, 244, 238, 0.96);
+  border-bottom: 1px solid var(--c-line);
+  backdrop-filter: blur(12px);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  margin-right: auto;
+  min-width: 0;
+}
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  border-radius: 13px;
+  background: var(--c-navy);
+  color: var(--c-gold);
+  display: grid;
+  place-items: center;
+  font-family: "Playfair Display SC", Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  color: var(--c-navy);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  min-width: 0;
+}
+.brand-text small {
+  color: var(--c-muted);
+  font-size: 0.57rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  margin-top: 5px;
+}
+.main-nav { display: none; }
+.header-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--c-wa);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 10px 14px;
+  white-space: nowrap;
+}
+.header-wa:hover { background: var(--c-wa-dark); }
+
+/* Hero */
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 620px;
+  overflow: hidden;
+  background: var(--c-navy);
+}
+.hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(6, 25, 44, 0.95) 0%, rgba(6, 25, 44, 0.7) 55%, rgba(6, 25, 44, 0.25) 100%);
+}
+.hero-content {
+  position: relative;
+  color: #fff;
+  padding: 78px 0;
+  max-width: 760px;
+}
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--c-teal);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.eyebrow-light { color: var(--c-gold); }
+.hero h1 {
+  margin: 0 0 18px;
+  font-family: "Playfair Display SC", Georgia, serif;
+  font-size: clamp(2.5rem, 9vw, 4.7rem);
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+}
+.hero h1 span {
+  display: block;
+  margin-top: 10px;
+  color: var(--c-gold);
+  font-size: 0.5em;
+  letter-spacing: 0.16em;
+  line-height: 1.2;
+}
+.hero-tagline {
+  max-width: 580px;
+  margin: 0 0 28px;
+  color: #d9e2ec;
+  font-size: clamp(1.05rem, 2.4vw, 1.3rem);
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 13px 21px;
+  font-size: 0.93rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+}
+.btn-gold { background: var(--c-gold); color: #1b2430; }
+.btn-gold:hover { background: #ffd15c; }
+.btn-outline-light { border-color: rgba(255, 255, 255, 0.7); color: #fff; }
+.btn-outline-light:hover { background: rgba(255, 255, 255, 0.14); }
+.btn-navy { background: var(--c-navy); color: #fff; }
+.btn-navy:hover { background: var(--c-navy-2); }
+.btn-wa { background: var(--c-wa); color: #fff; }
+.btn-wa:hover { background: var(--c-wa-dark); }
+.btn-outline-dark { background: #fff; border-color: var(--c-line); color: var(--c-navy); }
+.btn-outline-dark:hover { border-color: var(--c-navy); }
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  max-width: 500px;
+  margin: 34px 0 0;
+  padding: 20px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  list-style: none;
+}
+.hero-stats li { display: flex; flex-direction: column; gap: 2px; }
+.hero-stats strong {
+  color: var(--c-gold);
+  font-family: "Playfair Display SC", Georgia, serif;
+  font-size: 1.35rem;
+  line-height: 1.1;
+}
+.hero-stats span { color: #c3d0de; font-size: 0.78rem; }
+.hero-note { margin: 18px 0 0; color: rgba(255, 255, 255, 0.62); font-size: 0.75rem; }
+
+/* Avantages */
+.benefits { background: #fff; border-bottom: 1px solid var(--c-line); }
+.benefits-grid { display: grid; grid-template-columns: 1fr; }
+.benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--c-line);
+}
+.benefit:last-child { border-bottom: 0; }
+.benefit-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 auto;
+  border-radius: 14px;
+  background: #eef7f7;
+  font-size: 1.2rem;
+}
+.benefit strong { display: block; color: var(--c-navy); font-size: 0.98rem; }
+.benefit span:not(.benefit-icon) { display: block; color: var(--c-muted); font-size: 0.86rem; }
+
+/* Sections */
+.section { padding: 62px 0; }
+.section-alt { background: #fff; }
+.section-head { max-width: 720px; margin-bottom: 32px; }
+.section-head.center { text-align: center; margin-inline: auto; }
+.section h2 {
+  margin: 0 0 12px;
+  color: var(--c-navy);
+  font-family: "Playfair Display SC", Georgia, serif;
+  font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+  line-height: 1.12;
+}
+.section-intro { margin: 0; color: var(--c-muted); }
+.center-cta { margin-top: 28px; text-align: center; }
+
+/* Rayons */
+.rayons-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.rayon-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.rayon-media { aspect-ratio: 3 / 2; overflow: hidden; background: #e8edf3; }
+.rayon-media img { width: 100%; height: 100%; object-fit: cover; }
+.rayon-body { display: flex; flex: 1; flex-direction: column; padding: 20px; }
+.rayon-body h3 { margin: 0 0 8px; color: var(--c-navy); font-size: 1.08rem; }
+.rayon-body p { margin: 0 0 16px; color: var(--c-muted); font-size: 0.9rem; }
+.text-link {
+  margin-top: auto;
+  color: var(--c-teal);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.text-link:hover { color: var(--c-navy); }
+
+/* Bloc boutique */
+.split { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; }
+.split-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.split-body h2 { margin-bottom: 14px; }
+.split-body p { margin: 0 0 18px; color: var(--c-muted); }
+.check-list { display: grid; gap: 10px; margin: 0 0 22px; padding: 0; list-style: none; }
+.check-list li { display: flex; align-items: flex-start; gap: 10px; color: var(--c-ink); font-size: 0.93rem; }
+.check-list li span {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: #e9f7ef;
+  color: var(--c-wa);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+/* Étapes */
+.steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.step {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+}
+.step-num {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+  background: var(--c-gold);
+  color: var(--c-navy);
+  font-weight: 700;
+}
+.step h3 { margin: 0 0 8px; color: var(--c-navy); font-size: 1.05rem; }
+.step p { margin: 0; color: var(--c-muted); font-size: 0.9rem; }
+
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: 1fr; gap: 22px; align-items: stretch; }
+.contact-card {
+  padding: 26px;
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.contact-card h3 {
+  margin: 0 0 12px;
+  color: var(--c-navy);
+  font-family: "Playfair Display SC", Georgia, serif;
+  font-size: 1.35rem;
+}
+.contact-card p { margin: 0 0 12px; }
+.muted { color: var(--c-muted); font-size: 0.84rem; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+.horaires { display: grid; gap: 8px; margin: 18px 0 10px; padding: 16px 0 0; border-top: 1px solid var(--c-line); }
+.horaires div { display: flex; justify-content: space-between; gap: 14px; }
+.horaires dt { color: var(--c-muted); }
+.horaires dd { margin: 0; color: var(--c-navy); font-weight: 700; }
+.contact-phone { margin-top: 16px; font-size: 0.9rem; }
+.contact-phone a { color: var(--c-teal); font-weight: 700; }
+.map-card { min-width: 0; }
+.map-card iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 340px;
+  min-height: 340px;
+  border: 0;
+  border-radius: var(--radius);
+  display: block;
+  background: #e8edf3;
+}
+
+/* Pied de page */
+.site-footer { background: var(--c-navy); color: #c7d4e2; padding: 48px 0 18px; }
+.footer-grid { display: grid; grid-template-columns: 1fr; gap: 28px; }
+.brand-footer { margin: 0 0 10px; }
+.brand-footer .brand-mark { background: var(--c-gold); color: var(--c-navy); }
+.brand-footer .brand-text { color: #fff; }
+.brand-footer .brand-text small { color: #9fb1c4; }
+.footer-brand p { margin: 8px 0 0; color: #9fb1c4; font-size: 0.9rem; }
+.site-footer h3 {
+  margin: 0 0 10px;
+  color: #fff;
+  font-size: 0.92rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.footer-links { display: grid; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.footer-links a { color: #c7d4e2; text-decoration: none; font-size: 0.9rem; }
+.footer-links a:hover { color: var(--c-gold); }
+.site-footer p { margin: 6px 0; font-size: 0.9rem; }
+.site-footer a { color: #f5c95a; }
+.footer-note { color: #8fa2b7; font-size: 0.8rem; }
+.footer-bottom {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+.footer-bottom p { margin: 0; color: #8fa2b7; font-size: 0.78rem; text-align: center; }
+
+/* Bouton WhatsApp fixe */
+.wa-fixed {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 99;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: auto;
+  max-width: 100%;
+  min-height: 54px;
+  background: var(--c-wa);
+  color: #fff;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 10px 28px rgba(10, 80, 40, 0.4);
+}
+.wa-fixed:hover { background: var(--c-wa-dark); }
+
+/* Tablette */
+@media (min-width: 640px) {
+  .rayons-grid { grid-template-columns: repeat(2, 1fr); }
+  .benefits-grid { grid-template-columns: repeat(3, 1fr); }
+  .benefit {
+    padding: 22px 20px;
+    border-bottom: 0;
+    border-left: 1px solid var(--c-line);
+  }
+  .benefit:first-child { border-left: 0; padding-left: 0; }
+  .benefit:last-child { padding-right: 0; }
+}
+
+/* Desktop */
+@media (min-width: 820px) {
+  .main-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-left: auto;
+  }
+  .main-nav a {
+    color: var(--c-muted);
+    font-size: 0.86rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .main-nav a:hover { color: var(--c-navy); }
+  .header-wa { margin-left: 4px; }
+  .hero { min-height: 680px; }
+  .hero-content { padding: 96px 0; }
+  .section { padding: 82px 0; }
+  .split { grid-template-columns: 1.05fr 0.95fr; gap: 48px; }
+  .steps { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .contact-grid { grid-template-columns: 1.05fr 0.95fr; gap: 28px; }
+  .footer-grid { grid-template-columns: 1.4fr 0.8fr 1.1fr; gap: 40px; }
+  .wa-fixed {
+    left: auto;
+    right: 24px;
+    bottom: 24px;
+    width: auto;
+    padding-inline: 24px;
+  }
+  body { padding-bottom: 0; }
+}
+
+@media (min-width: 1040px) {
+  .rayons-grid { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn, .rayon-card, .text-link, .header-wa, .wa-fixed { transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease; }
+  .rayon-card:hover { transform: translateY(-3px); }
+  .btn:hover, .header-wa:hover, .wa-fixed:hover { transform: translateY(-1px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .rayon-card, .text-link, .header-wa, .wa-fixed { transition: none; }
+}
