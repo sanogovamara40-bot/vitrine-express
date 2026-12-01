@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Illustration CHIVAM'S MULTI-SERVICES</title>
+  <desc id="heroDesc">Carte des services : transfert d'argent, impression, photos d'identité, Campus France et téléphonie.</desc>
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041a2c"/>
+      <stop offset="0.55" stop-color="#062b46"/>
+      <stop offset="1" stop-color="#0a3b59"/>
+    </linearGradient>
+    <radialGradient id="heroGlowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0e8a6b" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#0e8a6b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heroGlowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5ee0b5" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#5ee0b5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="heroDots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#8ce8ce" opacity="0.1"/>
+    </pattern>
+    <filter id="heroSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#heroBg)"/>
+  <rect width="1200" height="800" fill="url(#heroDots)"/>
+  <circle cx="980" cy="90" r="370" fill="url(#heroGlowA)"/>
+  <circle cx="1120" cy="700" r="300" fill="url(#heroGlowB)"/>
+  <circle cx="1090" cy="640" r="178" fill="none" stroke="#6ee7c2" stroke-opacity="0.1" stroke-width="1.5"/>
+  <circle cx="1090" cy="640" r="124" fill="none" stroke="#6ee7c2" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M0 690 C 210 640 340 760 560 720 C 760 684 920 760 1200 700 L1200 800 L0 800Z" fill="#031827" opacity="0.45"/>
+  <text x="1120" y="735" text-anchor="middle" font-family="Playfair, Georgia, serif" font-size="360" font-weight="700" fill="#5ee0b5" opacity="0.035">C</text>
+
+  <g transform="translate(720 120)">
+    <rect width="400" height="560" rx="30" fill="#ffffff" fill-opacity="0.065" stroke="#ffffff" stroke-opacity="0.15"/>
+    <g transform="translate(28 30)">
+      <circle cx="25" cy="25" r="25" fill="#0e8a6b"/>
+      <text x="25" y="34" text-anchor="middle" font-family="Playfair, Georgia, serif" font-size="29" font-weight="700" fill="#ffffff">C</text>
+      <text x="66" y="22" font-family="Playfair, Georgia, serif" font-size="27" font-weight="700" fill="#ffffff">CHIVAM'S</text>
+      <text x="68" y="43" font-family="Karla, sans-serif" font-size="10" font-weight="700" fill="#8ce8ce" letter-spacing="2.4">MULTI-SERVICES</text>
+    </g>
+    <line x1="28" y1="92" x2="372" y2="92" stroke="#ffffff" stroke-opacity="0.1"/>
+
+    <g transform="translate(28 112)">
+      <g>
+        <rect width="52" height="52" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.09"/>
+        <g transform="translate(14 14)" fill="none" stroke="#6ee7c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="2" width="16" height="20" rx="4"/>
+          <path d="M9 6h6M9 18h6M12 9v6M9.5 11.5 12 9l2.5 2.5"/>
+        </g>
+        <text x="68" y="22" font-family="Karla, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Transfert d'argent</text>
+        <text x="68" y="41" font-family="Karla, sans-serif" font-size="11" fill="#a9c3d0">Wave · Orange Money</text>
+      </g>
+
+      <g transform="translate(0 78)">
+        <rect width="52" height="52" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.09"/>
+        <g transform="translate(14 14)" fill="none" stroke="#6ee7c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 8V3h12v5M6 17H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+          <rect x="6" y="14" width="12" height="7" rx="1"/>
+          <path d="M6 11h.01"/>
+        </g>
+        <text x="68" y="22" font-family="Karla, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Impression et photocopie</text>
+        <text x="68" y="41" font-family="Karla, sans-serif" font-size="11" fill="#a9c3d0">Documents, scans, reliures</text>
+      </g>
+
+      <g transform="translate(0 156)">
+        <rect width="52" height="52" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.09"/>
+        <g transform="translate(14 14)" fill="none" stroke="#6ee7c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="3"/>
+          <circle cx="8" cy="10" r="2.5"/>
+          <path d="M5 17c.6-2 1.6-3 3-3s2.4 1 3 3M14 9h5M14 13h5"/>
+        </g>
+        <text x="68" y="22" font-family="Karla, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Photos d'identité</text>
+        <text x="68" y="41" font-family="Karla, sans-serif" font-size="11" fill="#a9c3d0">Formats administratifs</text>
+      </g>
+
+      <g transform="translate(0 234)">
+        <rect width="52" height="52" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.09"/>
+        <g transform="translate(14 14)" fill="none" stroke="#6ee7c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 9l10-5 10 5-10 5L2 9Z"/>
+          <path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6"/>
+        </g>
+        <text x="68" y="22" font-family="Karla, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Campus France</text>
+        <text x="68" y="41" font-family="Karla, sans-serif" font-size="11" fill="#a9c3d0">Dossier et accompagnement</text>
+      </g>
+
+      <g transform="translate(0 312)">
+        <rect width="52" height="52" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.09"/>
+        <g transform="translate(14 14)" fill="none" stroke="#6ee7c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="6" y="2" width="12" height="20" rx="3"/>
+          <path d="M10 18h4"/>
+        </g>
+        <text x="68" y="22" font-family="Karla, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Téléphonie</text>
+        <text x="68" y="41" font-family="Karla, sans-serif" font-size="11" fill="#a9c3d0">Vente, accessoires, réparation</text>
+      </g>
+    </g>
+
+    <g transform="translate(28 516)">
+      <circle cx="5" cy="5" r="5" fill="#5ee0b5"/>
+      <text x="18" y="9" font-family="Karla, sans-serif" font-size="10" font-weight="700" fill="#8ce8ce" letter-spacing="1.7">CENTRE MULTI-SERVICES · KOUMASSI</text>
+    </g>
+  </g>
+</svg>

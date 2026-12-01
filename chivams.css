@@ -124,7 +124,7 @@ a:focus-visible { outline: 3px solid var(--c-green); outline-offset: 3px; }
   align-items: center;
   min-height: 620px;
   overflow: hidden;
-  background: var(--c-navy);
+  background: radial-gradient(circle at 82% 18%, rgba(14, 138, 107, 0.32), transparent 40%), var(--c-navy);
 }
 .hero > img {
   position: absolute;
@@ -132,11 +132,12 @@ a:focus-visible { outline: 3px solid var(--c-green); outline-offset: 3px; }
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 72% center;
 }
 .hero-veil {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(4, 30, 50, 0.96) 0%, rgba(4, 30, 50, 0.74) 55%, rgba(4, 30, 50, 0.3) 100%);
+  background: linear-gradient(90deg, rgba(4, 30, 50, 0.94) 0%, rgba(4, 30, 50, 0.78) 52%, rgba(4, 30, 50, 0.18) 100%);
 }
 .hero-content {
   position: relative;
@@ -294,6 +295,45 @@ a:focus-visible { outline: 3px solid var(--c-green); outline-offset: 3px; }
   text-decoration: none;
 }
 .service-link:hover { color: var(--c-navy); }
+.service-card--wide {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  background: linear-gradient(135deg, #eef9f5 0%, #ffffff 72%);
+  border-color: #cfe8df;
+}
+.service-card--wide .service-icon { margin-bottom: 0; }
+.service-card-copy h3 { margin-bottom: 4px; }
+.service-card-copy p { max-width: 44rem; margin-bottom: 0; }
+.service-card--wide .service-link { margin-top: 0; white-space: nowrap; }
+
+@media (max-width: 639px) {
+  .hero > img,
+  .hero-veil { display: none; }
+  .hero {
+    background: radial-gradient(circle at 85% 15%, rgba(14, 138, 107, 0.42), transparent 44%), linear-gradient(145deg, #041a2c, #082f4b);
+  }
+  .hero::before {
+    content: "C";
+    position: absolute;
+    right: -24px;
+    bottom: -90px;
+    color: rgba(94, 224, 181, 0.06);
+    font-family: "Playfair Display SC", Georgia, serif;
+    font-size: 22rem;
+    line-height: 1;
+    pointer-events: none;
+  }
+  .service-card--wide {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 12px 14px;
+    padding: 20px;
+  }
+  .service-card--wide .service-icon { width: 48px; height: 48px; }
+  .service-card--wide .service-link { grid-column: 2; }
+}
 
 .service-feature {
   position: relative;

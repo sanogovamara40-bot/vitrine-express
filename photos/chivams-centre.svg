@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="centerTitle centerDesc">
+  <title id="centerTitle">Illustration d'un centre multi-services CHIVAM'S</title>
+  <desc id="centerDesc">Ordinateur, imprimante, téléphone, documents et icônes des services du quotidien.</desc>
+  <defs>
+    <linearGradient id="centerBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fcfb"/>
+      <stop offset="0.6" stop-color="#eef8f4"/>
+      <stop offset="1" stop-color="#e4f3ed"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0e8a6b" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0e8a6b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="centerDots" width="42" height="42" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#0e8a6b" opacity="0.1"/>
+    </pattern>
+    <filter id="centerShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#082a44" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#centerBg)"/>
+  <rect width="1200" height="800" fill="url(#centerDots)"/>
+  <circle cx="1100" cy="100" r="330" fill="url(#centerGlow)"/>
+  <circle cx="80" cy="760" r="260" fill="url(#centerGlow)"/>
+  <text x="1100" y="760" text-anchor="middle" font-family="Playfair, Georgia, serif" font-size="340" font-weight="700" fill="#0e8a6b" opacity="0.035">C</text>
+
+  <g transform="translate(70 50)" filter="url(#centerShadow)">
+    <rect width="1060" height="700" rx="36" fill="#ffffff" fill-opacity="0.92" stroke="#dce6e2" stroke-width="1.5"/>
+
+    <rect x="32" y="30" width="996" height="96" rx="22" fill="#f2f9f6"/>
+    <circle cx="82" cy="78" r="26" fill="#0e8a6b"/>
+    <text x="82" y="87" text-anchor="middle" font-family="Playfair, Georgia, serif" font-size="30" font-weight="700" fill="#ffffff">C</text>
+    <text x="122" y="68" font-family="Playfair, Georgia, serif" font-size="30" font-weight="700" fill="#082a44">CHIVAM'S</text>
+    <text x="124" y="91" font-family="Karla, sans-serif" font-size="11" font-weight="700" fill="#0e8a6b" letter-spacing="2.4">MULTI-SERVICES · KOUMASSI, ABIDJAN</text>
+    <g transform="translate(750 54)">
+      <rect width="248" height="42" rx="21" fill="#0e8a6b" fill-opacity="0.1"/>
+      <text x="124" y="26" text-anchor="middle" font-family="Karla, sans-serif" font-size="13" font-weight="700" fill="#0e8a6b">Un seul lieu pour avancer</text>
+    </g>
+
+    <g transform="translate(32 150)">
+      <g>
+        <rect width="188" height="110" rx="18" fill="#f7fbf9" stroke="#e2ede9"/>
+        <rect x="16" y="16" width="42" height="42" rx="12" fill="#e8f5f0"/>
+        <g transform="translate(25 25)" fill="none" stroke="#0e8a6b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="2" width="14" height="20" rx="4"/>
+          <path d="M8 6h6M8 18h6M10 9v6M8 11.5 10 9l2 2.5"/>
+        </g>
+        <text x="16" y="80" font-family="Karla, sans-serif" font-size="14" font-weight="700" fill="#082a44">Transfert</text>
+        <text x="16" y="96" font-family="Karla, sans-serif" font-size="10.5" fill="#5e707e">Wave · Orange</text>
+      </g>
+      <g transform="translate(202 0)">
+        <rect width="188" height="110" rx="18" fill="#f7fbf9" stroke="#e2ede9"/>
+        <rect x="16" y="16" width="42" height="42" rx="12" fill="#e8f5f0"/>
+        <g transform="translate(25 25)" fill="none" stroke="#0e8a6b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 7V3h14v4M5 16H3a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h18a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+          <rect x="5" y="13" width="14" height="7" rx="1"/>
+          <path d="M5 10h.01"/>
+        </g>
+        <text x="16" y="80" font-family="Karla, sans-serif" font-size="14" font-weight="700" fill="#082a44">Impression</text>
+        <text x="16" y="96" font-family="Karla, sans-serif" font-size="10.5" fill="#5e707e">Copies · scans</text>
+      </g>
+      <g transform="translate(404 0)">
+        <rect width="188" height="110" rx="18" fill="#f7fbf9" stroke="#e2ede9"/>
+        <rect x="16" y="16" width="42" height="42" rx="12" fill="#e8f5f0"/>
+        <g transform="translate(25 25)" fill="none" stroke="#0e8a6b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="3"/>
+          <circle cx="8" cy="10" r="2.5"/>
+          <path d="M5 17c.6-2 1.6-3 3-3s2.4 1 3 3M14 9h5M14 13h5"/>
+        </g>
+        <text x="16" y="80" font-family="Karla, sans-serif" font-size="14" font-weight="700" fill="#082a44">Photo ID</text>
+        <text x="16" y="96" font-family="Karla, sans-serif" font-size="10.5" fill="#5e707e">Formats admin.</text>
+      </g>
+      <g transform="translate(606 0)">
+        <rect width="188" height="110" rx="18" fill="#f7fbf9" stroke="#e2ede9"/>
+        <rect x="16" y="16" width="42" height="42" rx="12" fill="#e8f5f0"/>
+        <g transform="translate(25 25)" fill="none" stroke="#0e8a6b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 9l10-5 10 5-10 5L2 9Z"/>
+          <path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6"/>
+        </g>
+        <text x="16" y="80" font-family="Karla, sans-serif" font-size="14" font-weight="700" fill="#082a44">Campus France</text>
+        <text x="16" y="96" font-family="Karla, sans-serif" font-size="10.5" fill="#5e707e">Accompagnement</text>
+      </g>
+      <g transform="translate(808 0)">
+        <rect width="188" height="110" rx="18" fill="#f7fbf9" stroke="#e2ede9"/>
+        <rect x="16" y="16" width="42" height="42" rx="12" fill="#e8f5f0"/>
+        <g transform="translate(25 25)" fill="none" stroke="#0e8a6b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="6" y="2" width="12" height="20" rx="3"/>
+          <path d="M10 18h4"/>
+        </g>
+        <text x="16" y="80" font-family="Karla, sans-serif" font-size="14" font-weight="700" fill="#082a44">Téléphonie</text>
+        <text x="16" y="96" font-family="Karla, sans-serif" font-size="10.5" fill="#5e707e">Vente · réparation</text>
+      </g>
+    </g>
+
+    <rect x="32" y="604" width="996" height="18" rx="9" fill="#0e8a6b" fill-opacity="0.14"/>
+
+    <g transform="translate(100 330)" filter="url(#centerShadow)">
+      <rect width="380" height="250" rx="22" fill="#082a44"/>
+      <rect x="16" y="16" width="348" height="200" rx="14" fill="#0f3b5c"/>
+      <path d="M150 250h80l10 28H140z" fill="#082a44"/>
+      <rect x="120" y="278" width="140" height="12" rx="6" fill="#082a44"/>
+
+      <circle cx="36" cy="36" r="4" fill="#ff7a7a"/>
+      <circle cx="50" cy="36" r="4" fill="#ffc857"/>
+      <circle cx="64" cy="36" r="4" fill="#5ee0b5"/>
+
+      <rect x="32" y="58" width="76" height="142" rx="12" fill="#0e8a6b" fill-opacity="0.22"/>
+      <circle cx="70" cy="84" r="13" fill="#0e8a6b"/>
+      <text x="70" y="89" text-anchor="middle" font-family="Playfair, Georgia, serif" font-size="16" font-weight="700" fill="#ffffff">C</text>
+      <rect x="48" y="112" width="44" height="7" rx="3.5" fill="#8ce8ce" fill-opacity="0.8"/>
+      <rect x="48" y="128" width="44" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.24"/>
+      <rect x="48" y="144" width="30" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.24"/>
+
+      <rect x="126" y="58" width="100" height="64" rx="10" fill="#ffffff" fill-opacity="0.09"/>
+      <rect x="238" y="58" width="100" height="64" rx="10" fill="#ffffff" fill-opacity="0.09"/>
+      <rect x="126" y="136" width="100" height="64" rx="10" fill="#ffffff" fill-opacity="0.09"/>
+      <rect x="238" y="136" width="100" height="64" rx="10" fill="#ffffff" fill-opacity="0.09"/>
+
+      <g fill="none" stroke="#6ee7c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <g transform="translate(150 74)">
+          <rect x="3" y="1" width="12" height="18" rx="3"/><path d="M7 5h4M7 15h4M8 8v4M7 10l1-2 1 2"/>
+        </g>
+        <g transform="translate(262 74)">
+          <path d="M4 6V2h12v4M4 14H2a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/>
+          <rect x="4" y="12" width="12" height="6" rx="1"/>
+        </g>
+        <g transform="translate(150 152)">
+          <rect x="1" y="3" width="18" height="14" rx="3"/><circle cx="7" cy="9" r="2.2"/><path d="M4 15c.5-2 1.5-3 3-3s2.5 1 3 3M13 8h4M13 12h4"/>
+        </g>
+        <g transform="translate(262 152)">
+          <path d="M1 7l9-4 9 4-9 4L1 7Z"/><path d="M5 9.5V14c0 1.3 2.2 2.5 5 2.5s5-1.2 5-2.5V9.5"/>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(548 382)" filter="url(#centerShadow)">
+      <rect width="268" height="190" rx="20" fill="#ffffff" stroke="#dce6e2" stroke-width="1.5"/>
+      <rect x="22" y="22" width="224" height="62" rx="12" fill="#e8f5f0"/>
+      <rect x="48" y="44" width="132" height="10" rx="5" fill="#0e8a6b" fill-opacity="0.24"/>
+      <circle cx="222" cy="44" r="7" fill="#0e8a6b"/>
+      <rect x="40" y="100" width="188" height="64" rx="10" fill="#f7fbf9" stroke="#e2ede9"/>
+      <path d="M62 118h144M62 134h144M62 150h90" stroke="#b9d4cb" stroke-width="4" stroke-linecap="round"/>
+      <rect x="40" y="174" width="188" height="7" rx="3.5" fill="#dce6e2"/>
+    </g>
+
+    <g transform="translate(880 462) rotate(-8)" filter="url(#centerShadow)">
+      <rect width="88" height="156" rx="18" fill="#082a44"/>
+      <rect x="7" y="9" width="74" height="138" rx="13" fill="#e8f5f0"/>
+      <rect x="27" y="4" width="34" height="6" rx="3" fill="#082a44"/>
+      <rect x="17" y="28" width="42" height="15" rx="7.5" fill="#0e8a6b" fill-opacity="0.8"/>
+      <rect x="28" y="52" width="42" height="11" rx="5.5" fill="#ffffff"/>
+      <rect x="17" y="72" width="52" height="11" rx="5.5" fill="#ffffff"/>
+      <rect x="28" y="92" width="36" height="11" rx="5.5" fill="#0e8a6b" fill-opacity="0.18"/>
+      <circle cx="44" cy="128" r="10" fill="#0e8a6b"/>
+      <path d="M40 128l3 3 6-7" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <g transform="translate(380 548) rotate(-5)" filter="url(#centerShadow)">
+      <rect width="132" height="86" rx="12" fill="#ffffff" stroke="#dce6e2" stroke-width="1.5"/>
+      <circle cx="31" cy="33" r="15" fill="#e8f5f0"/>
+      <circle cx="31" cy="28" r="5" fill="#0e8a6b"/>
+      <path d="M20 45c2-8 5-11 11-11s9 3 11 11" fill="#0e8a6b" fill-opacity="0.72"/>
+      <path d="M58 28h54M58 41h54M58 54h36" stroke="#b9d4cb" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(300 585) rotate(6)">
+      <rect width="105" height="72" rx="10" fill="#ffffff" stroke="#dce6e2" stroke-width="1.5"/>
+      <path d="M18 22h69M18 36h69M18 50h44" stroke="#b9d4cb" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

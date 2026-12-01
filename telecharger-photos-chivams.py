@@ -9,13 +9,13 @@ PHOTOS = os.path.join(BASE, "photos")
 UA = {"User-Agent": "Mozilla/5.0"}
 
 # (id Pexels, nom local, description)
+# Les visuels d'accueil et du centre de services sont désormais des
+# illustrations SVG locales : photos/chivams-accueil.svg et chivams-centre.svg.
 IMAGES = [
-    ("11297769", "chivams-hero.webp", "intérieur moderne d'une boutique high-tech"),
     ("34444234", "chivams-telephonie.webp", "coques et accessoires de téléphone"),
     ("18071814", "chivams-maison.webp", "cafetière et bouilloire"),
     ("11833899", "chivams-bureau.webp", "imprimante moderne sur un bureau"),
     ("6169055", "chivams-livraison.webp", "cartons sur un diable de livraison"),
-    ("13253592", "chivams-boutique.webp", "rayons de produits bien rangés"),
 ]
 
 for pid, name, desc in IMAGES:
