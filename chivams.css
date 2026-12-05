@@ -898,3 +898,304 @@ a:focus-visible { outline: 3px solid var(--c-green); outline-offset: 3px; }
   html { scroll-behavior: auto; }
   .btn, .service-card, .service-link, .header-wa, .wa-fixed, .trust-item, .balea-card, .balea-link { transition: none; }
 }
+
+/* ============================================================
+   Profondeur 3D, lumière et micro-interactions fluides
+   ============================================================ */
+:root {
+  --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
+  --glow-mint: rgba(94, 224, 181, 0.38);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Fine barre de progression */
+.scroll-progress {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 200;
+  width: var(--progress, 0%);
+  height: 3px;
+  background: linear-gradient(90deg, var(--c-green), #5ee0b5 58%, #ffffff);
+  box-shadow: 0 0 18px var(--glow-mint);
+  pointer-events: none;
+  transition: width 0.12s linear;
+}
+
+/* En-tête qui prend de la profondeur au défilement */
+.site-header {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.site-header.is-scrolled {
+  background: rgba(244, 248, 247, 0.985);
+  border-bottom-color: transparent;
+  box-shadow: 0 14px 38px rgba(8, 42, 68, 0.12);
+}
+
+/* Décor du hero : grille en perspective + halo */
+.hero {
+  isolation: isolate;
+  perspective: 1400px;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -12% -6%;
+  z-index: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 52px 52px;
+  -webkit-mask-image: radial-gradient(circle at 62% 38%, #000 0%, transparent 68%);
+  mask-image: radial-gradient(circle at 62% 38%, #000 0%, transparent 68%);
+  opacity: 0.55;
+  transform: perspective(720px) rotateX(58deg) translateY(-10%) scale(1.45);
+  transform-origin: center top;
+  pointer-events: none;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  top: -170px;
+  right: -130px;
+  z-index: 0;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(94, 224, 181, 0.24), transparent 68%);
+  filter: blur(18px);
+  pointer-events: none;
+}
+.hero-layout {
+  z-index: 1;
+  perspective: 1300px;
+}
+.hero-panel {
+  transform-style: preserve-3d;
+  box-shadow:
+    0 34px 90px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+.hero-panel-top,
+.hero-panel-grid,
+.hero-panel-address {
+  transform: translateZ(20px);
+}
+.hero-panel-grid li {
+  transition:
+    transform 0.4s var(--ease-fluid),
+    background-color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Apparition douce des blocs au défilement */
+@supports (translate: 0 1px) {
+  .js .reveal {
+    opacity: 0;
+    translate: 0 26px;
+    transition:
+      opacity 0.8s var(--ease-fluid),
+      translate 0.8s var(--ease-fluid);
+    transition-delay: calc(var(--reveal-i, 0) * 55ms);
+  }
+  .js .reveal.is-visible {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* Cartes : relief, halo qui suit le pointeur, image qui respire */
+.service-card,
+.balea-card,
+.service-feature,
+.step,
+.contact-card,
+.centre-panel {
+  position: relative;
+  transform-style: preserve-3d;
+  transition:
+    transform 0.55s var(--ease-fluid),
+    box-shadow 0.55s var(--ease-fluid),
+    border-color 0.3s ease;
+}
+.service-card,
+.balea-card,
+.contact-card,
+.service-feature,
+.centre-panel {
+  overflow: hidden;
+}
+.service-card::after,
+.balea-card::after,
+.contact-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    430px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(94, 224, 181, 0.16),
+    transparent 62%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+.service-card > *,
+.balea-card > *,
+.contact-card > * {
+  position: relative;
+  z-index: 1;
+}
+.balea-media img {
+  transition: transform 0.7s var(--ease-fluid);
+}
+
+/* Boutons : reflet lumineux au survol */
+.btn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  transition:
+    transform 0.35s var(--ease-fluid),
+    box-shadow 0.35s var(--ease-fluid),
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  z-index: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 26%,
+    rgba(255, 255, 255, 0.38) 48%,
+    transparent 70%
+  );
+  transform: translateX(-135%);
+  transition: transform 0.7s var(--ease-fluid);
+  pointer-events: none;
+}
+.btn:hover::after {
+  transform: translateX(135%);
+}
+.btn:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+/* Le bouton WhatsApp respire doucement */
+.wa-fixed {
+  isolation: isolate;
+  box-shadow: 0 16px 38px rgba(10, 80, 40, 0.34);
+}
+.wa-fixed::before {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  z-index: 0;
+  border: 1px solid rgba(94, 224, 181, 0.58);
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+}
+.wa-fixed > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes panelFloat {
+  0%, 100% { transform: translateY(0) rotateX(0deg) rotateY(0deg); }
+  50% { transform: translateY(-10px) rotateX(1.2deg) rotateY(-1.2deg); }
+}
+@keyframes orbDrift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(-24px, 18px, 0) scale(1.08); }
+}
+@keyframes waPulse {
+  0% { opacity: 0.55; transform: scale(0.98); }
+  70%, 100% { opacity: 0; transform: scale(1.12); }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero-panel-grid li:hover {
+    transform: translateZ(18px) translateY(-2px);
+    background: rgba(255, 255, 255, 0.11);
+    border-color: rgba(94, 224, 181, 0.32);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .service-card:hover,
+  .balea-card:hover,
+  .service-feature:hover,
+  .step:hover,
+  .contact-card:hover,
+  .centre-panel:hover {
+    transform:
+      perspective(900px)
+      rotateX(var(--rx, 0deg))
+      rotateY(var(--ry, 0deg))
+      translateY(-6px);
+    box-shadow: 0 30px 72px rgba(8, 42, 68, 0.15);
+  }
+  .service-card:hover,
+  .balea-card:hover,
+  .step:hover,
+  .contact-card:hover {
+    border-color: #b9dcd1;
+  }
+  .service-card:hover::after,
+  .balea-card:hover::after,
+  .contact-card:hover::after {
+    opacity: 1;
+  }
+  .balea-card:hover .balea-media img {
+    transform: scale(1.055);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero::after {
+    animation: orbDrift 13s ease-in-out infinite alternate;
+  }
+  .hero-panel {
+    animation: panelFloat 7.5s ease-in-out infinite;
+  }
+  .wa-fixed::before {
+    animation: waPulse 3.1s ease-out infinite;
+  }
+}
+
+@media (hover: none) {
+  .service-card:hover,
+  .balea-card:hover,
+  .service-feature:hover,
+  .step:hover,
+  .contact-card:hover,
+  .centre-panel:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero::after,
+  .hero-panel,
+  .wa-fixed::before {
+    animation: none;
+  }
+  .scroll-progress {
+    transition: none;
+  }
+  @supports (translate: 0 1px) {
+    .js .reveal {
+      opacity: 1;
+      translate: none;
+    }
+  }
+}
